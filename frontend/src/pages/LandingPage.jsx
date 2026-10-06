@@ -65,8 +65,8 @@ export default function LandingPage() {
       <div className="z-10 text-center flex flex-col items-center space-y-6 md:space-y-8 px-4 w-full">
         <div className="h-20 sm:h-24 md:h-20 flex items-end justify-center">
           {showLine1 && (
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-poppins font-medium text-pink-600 leading-tight">
-              <Typewriter text="Hey Tuhina, my wifu ❤️" />
+            <h1 className="text-4xl sm:text-5xl md:text-6xl font-pacifico font-bold text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-rose-400 leading-tight">
+              <Typewriter text="Hey Rishu, my Sis ❤️" />
             </h1>
           )}
         </div>

@@ -10,7 +10,7 @@ export default function App() {
   const location = useLocation();
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-pink-200 to-purple-200 overflow-hidden text-gray-800">
+    <div className="min-h-screen bg-transparent overflow-hidden text-gray-800 font-poppins">
       <GlobalAudio />
       <AnimatePresence mode="wait">
         <Routes location={location} key={location.pathname}>

@@ -6,14 +6,15 @@ import { SlideshowModal } from "../components/SlideshowModal";
 import { FloatingElements } from "../components/ui/FloatingElements";
 
 const MEMORIES = [
-  { id: 1, img: "/mermories/1000060104.jpg.jpeg", caption: "This was one of my favorite days ❤️", rotate: -4 },
-  { id: 2, img: "/mermories/1000153404.jpg.jpeg", caption: "I still remember laughing so hard here 😊", rotate: 3 },
-  { id: 3, img: "/mermories/1000155705.jpg.jpeg", caption: "That time we got lost... completely worth it", rotate: -2 },
-  { id: 4, img: "/mermories/1000167173.jpg.jpeg", caption: "A quiet moment perfectly captured ✨", rotate: 5 },
-  { id: 5, img: "/mermories/1000223075.jpg.jpeg", caption: "Just looking at this makes me smile", rotate: -5 },
-  { id: 6, img: "/mermories/Screenshot 2026-04-24 234116.png", caption: "Here's to the memories we've yet to make 🥂", rotate: 4 },
-  { id: 7, img: "/mermories/Screenshot 2026-04-24 234127.png", caption: "You always look so gorgeous 🥰", rotate: -3 },
-  { id: 8, img: "/mermories/Screenshot 2026-04-24 234209.png", caption: "Forever my favorite person ❤️", rotate: 2 },
+  { id: 1, img: "/mermories/photo (1).jfif", caption: "This was one of my favorite days ❤️", rotate: -4 },
+  { id: 2, img: "/mermories/photo (2).jfif", caption: "I still remember laughing so hard here 😊", rotate: 3 },
+  { id: 3, img: "/mermories/photo (3).jfif", caption: "That time we got lost... completely worth it", rotate: -2 },
+  { id: 4, img: "/mermories/photo (4).jfif", caption: "A quiet moment perfectly captured ✨", rotate: 5 },
+  { id: 5, img: "/mermories/photo (5).jfif", caption: "Just looking at this makes me smile", rotate: -5 },
+  { id: 6, img: "/mermories/photo (6).jfif", caption: "Here's to the memories we've yet to make 🥂", rotate: 4 },
+  { id: 7, img: "/mermories/photo (7).jfif", caption: "You always look so gorgeous 🥰", rotate: -3 },
+  { id: 8, img: "/mermories/photo (8).jfif", caption: "Forever my favorite person ❤️", rotate: 2 },
+  { id: 9, img: "/mermories/photo.jfif", caption: "And there are so many more to come! ✨", rotate: -4 },
 ];
 
 export default function MemoriesPage() {

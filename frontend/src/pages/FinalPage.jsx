@@ -20,7 +20,7 @@ export default function FinalPage() {
     }
 
     // Cinematic Delay Sequence
-    const t1 = setTimeout(() => setStep(1), 1500);  // Hey Tuhina
+    const t1 = setTimeout(() => setStep(1), 1500);  // Hey Rishu
     const t2 = setTimeout(() => setStep(2), 5000);  // Today is...
     const t3 = setTimeout(() => setStep(3), 8500);  // Smile...
     const t4 = setTimeout(() => setStep(4), 12000); // Show Cake smoothly
@@ -130,7 +130,7 @@ export default function FinalPage() {
              
              {step === 1 && (
                <motion.p key="step1" initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -20 }} transition={{ duration: 1.5 }} className="text-3xl sm:text-4xl md:text-5xl font-dancing text-pink-500 absolute bottom-0">
-                 Hey Tuhina ❤️
+                 Hey Rishu ❤️
                </motion.p>
              )}
              
@@ -162,7 +162,7 @@ export default function FinalPage() {
                         animate={{ scale: [1, 1.05, 1], filter: ['brightness(1)', 'brightness(1.2)', 'brightness(1)'] }}
                         transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
                      >
-                       HAPPY BIRTHDAY<br/>TUHINA 🎉
+                       HAPPY BIRTHDAY<br/>RISHU 🎉
                      </motion.h1>
                  </div>
                </motion.div>
